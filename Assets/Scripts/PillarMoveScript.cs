@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PillarMoveScript : MonoBehaviour
 {
-    public float moveSpeed = 3f;
+    [SerializeField] private float moveSpeed = 3f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
