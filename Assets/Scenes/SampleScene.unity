@@ -1419,6 +1419,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1570251902}
   - component: {fileID: 1570251903}
+  - component: {fileID: 1570251904}
   m_Layer: 0
   m_Name: PillarSpawner
   m_TagString: Untagged
@@ -1442,6 +1443,20 @@ Transform:
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1570251903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570251900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2b19773592aedc42abe7d74727ccfc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
+  objectToSpawn: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+  spawnInteral: 0
+--- !u!114 &1570251904
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
