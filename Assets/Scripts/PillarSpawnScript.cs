@@ -7,7 +7,7 @@ public class PillarSpawnScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        InvokeRepeating(nameof(Spawn), spawnInteral, spawnInteral);
+        InvokeRepeating(nameof(Spawn), 0f, spawnInteral);
     }
 
     // Update is called once per frame

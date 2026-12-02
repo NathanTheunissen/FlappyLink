@@ -1455,7 +1455,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
   objectToSpawn: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
-  spawnInteral: 0
+  spawnInteral: 2
 --- !u!114 &1570251904
 MonoBehaviour:
   m_ObjectHideFlags: 0
