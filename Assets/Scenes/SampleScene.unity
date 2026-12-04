@@ -1456,6 +1456,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
   objectToSpawn: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
   spawnInteral: 2
+  maxYOffset: 3
 --- !u!114 &1570251904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1468,7 +1469,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d94b5e4e4e9efd44a02ba57391ebf84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PillarMoveScript
-  moveSpeed: 3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
